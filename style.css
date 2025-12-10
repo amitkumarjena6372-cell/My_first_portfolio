@@ -1,0 +1,131 @@
+/* ---------- Base Styles ---------- */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* ---------- Header ---------- */
+header {
+  text-align: center;
+  background-color: #0078d7;
+  color: white;
+  padding: 2rem 0;
+}
+
+/* Header animation */
+header h1 {
+  animation: slideIn 1s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------- Navigation ---------- */
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s, transform 0.3s;
+}
+
+/* Hover effect for nav links */
+nav a:hover {
+  color: #ffdf00;
+  transform: scale(1.1);
+}
+
+/* ---------- Section Style ---------- */
+section {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  
+  /* Fade-in animation */
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 1s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#about { animation-delay: 0.2s; }
+#skills { animation-delay: 0.4s; }
+#projects { animation-delay: 0.6s; }
+#contact { animation-delay: 0.8s; }
+
+/* ---------- Section Headings ---------- */
+h2 {
+  color: #0078d7;
+}
+
+/* ---------- Project Cards ---------- */
+.project {
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0078d7;
+  color: white;
+}
+
+/* ---------- Contact Icons ---------- */
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+/* Common button style */
+.contact-icons a {
+  font-size: 1.8rem;
+  color: white;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+/* Individual app colors */
+.contact-icons a:nth-child(1) { background-color: #d93025; } /* Gmail - Red */
+.contact-icons a:nth-child(2) { background-color: #0077b5; } /* LinkedIn - Blue */
+.contact-icons a:nth-child(3) { background-color: #333333; } /* GitHub - Black */
+.contact-icons a:nth-child(4) { background-color: #E4405F; } /* Instagram - Pink */
+
+
+/* Hover effects */
+.contact-icons a:hover {
+  transform: scale(1.15);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+  opacity: 0.9;
+}
